@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <aside class="sidebar">
+        <h2>MyAccount</h2>
+
+        <nav class="dashboard-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#">My Profile</a>
+            <a href="#">Settings</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <h2>Dashboard</h2>
+            <p id="header-username">Fawaz Lawal</p>
+        </header>
+
+        <section class="welcome-card">
+            <h1>Welcome, <span id="welcome-name">Fawaz</span> 👋</h1>
+            <p>Manage your account and personal information.</p>
+        </section>
+
+        <section class="profile-card">
+            <h2>Account Information</h2>
+
+            <div class="profile-details">
+                <p>Full Name</p>
+                <h3 id="display-fullname">Fawaz Lawal</h3>
+            </div>
+
+            <div class="profile-details">
+                <p>ola</p>
+                <h3 id="display-username">johndoe</h3>
+            </div>
+
+            <div class="profile-details">
+                <p>Email Address</p>
+                <h3 id="display-email">lawalfawaz222@gmail.com</h3>
+            </div>
+
+            <div class="profile-details">
+                <p>Account Status</p>
+                <h3 id="account-status">Active</h3>
+            </div>
+
+            <button type="button" id="edit-profile">
+                Edit Profile
+            </button>
+        </section>
+
+        <section class="account-settings">
+            <h2>Account Settings</h2>
+            <p>Manage your account preferences.</p>
+
+            <button type="button" id="change-password">
+                Change Password
+            </button>
+
+            <button type="button" id="logout-button">
+                Logout
+            </button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
